@@ -28,7 +28,7 @@ class BundleUploadMonitorTest {
             .options(wireMockConfig().dynamicPort())
             .build();
 
-    private final String textPrefix = "Jenkins Health Advisor by CloudBees failed!";
+    private final String textPrefix = "Jenkins Health Advisor by Cloudbees failed!";
 
     @BeforeEach
     void setup() {

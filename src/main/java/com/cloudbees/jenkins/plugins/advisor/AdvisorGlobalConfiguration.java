@@ -123,7 +123,7 @@ public class AdvisorGlobalConfiguration extends ManagementLink
             "com.cloudbees.opscenter.server.model.ConnectedMasterSupportComponent",
             "org.jenkinsci.plugins.useractivity.support.UserActivityComponent",
             "com.cloudbees.opscenter.support.FIPSSupport",
-            "com.cloudbees.jenkins.plugins.assurance.CloudBeesAssuranceSupport");
+            "com.cloudbees.jenkins.plugins.assurance.CloudbeesAssuranceSupport");
 
     private static final Set<String> ALLOWED_COMPONENTS;
 
@@ -275,7 +275,7 @@ public class AdvisorGlobalConfiguration extends ManagementLink
             }
         } catch (Exception e) {
             LOG.severe(
-                    "Unable to save Jenkins Health Advisor by CloudBees configuration: " + Functions.printThrowable(e));
+                    "Unable to save Jenkins Health Advisor by Cloudbees configuration: " + Functions.printThrowable(e));
             return FormValidation.error("Unable to save configuration: " + e.getMessage());
         }
     }

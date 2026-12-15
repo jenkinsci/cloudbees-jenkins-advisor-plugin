@@ -60,7 +60,7 @@ public class BundleUpload extends AsyncPeriodicWork {
 
         if (!config.isPluginEnabled()) {
             // How could it be possible ?
-            log(Level.INFO, "Jenkins Health Advisor by CloudBees plugin disabled. Skipping bundle upload.");
+            log(Level.INFO, "Jenkins Health Advisor by Cloudbees plugin disabled. Skipping bundle upload.");
             updateLastBundleResult(
                     config, createTimestampedWarnMessage("<strong>Plugin disabled</strong>, the upload was skipped"));
             return;

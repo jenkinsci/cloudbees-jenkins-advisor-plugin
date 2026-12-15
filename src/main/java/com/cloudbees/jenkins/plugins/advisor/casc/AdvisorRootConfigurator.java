@@ -26,7 +26,7 @@ import org.kohsuke.accmod.Restricted;
 import org.kohsuke.accmod.restrictions.NoExternalUse;
 
 /**
- * A root element configurator used for configuring CloudBees Jenkins Advisor through {@link io.jenkins.plugins.casc.ConfigurationAsCode}
+ * A root element configurator used for configuring Cloudbees Jenkins Advisor through {@link io.jenkins.plugins.casc.ConfigurationAsCode}
  * https://github.com/jenkinsci/configuration-as-code-plugin
  */
 @Extension(optional = true)
@@ -110,7 +110,7 @@ public class AdvisorRootConfigurator extends BaseConfigurator<AdvisorGlobalConfi
             // In UI, if the fields are invalid, the configuration is not applied, so here we throw an exception
             throw new ConfiguratorException(
                     this,
-                    "Invalid configuration for CloudBees Jenkins Advisor. Please check the logs and review the content in the yaml file.");
+                    "Invalid configuration for Cloudbees Jenkins Advisor. Please check the logs and review the content in the yaml file.");
         }
         updateConfiguration(advisor, email, cc, true, nagDisabled, excludedComponents);
 

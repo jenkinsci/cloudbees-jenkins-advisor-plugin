@@ -1,7 +1,7 @@
 <?jelly escape-by-default='true'?>
 <j:jelly xmlns:j="jelly:core" xmlns:st="jelly:stapler">
   <st:documentation>
-    Check if Jenkins Health Advisor by CloudBees the server is available.
+    Check if Jenkins Health Advisor by Cloudbees the server is available.
   </st:documentation>
   
   <div>
@@ -16,7 +16,7 @@
       <div class="alert alert-success" role="alert">
         <strong>
           <i class="fa fa-thumbs-up"/>
-          Jenkins Health Advisor by CloudBees has been successfully connected.
+          Jenkins Health Advisor by Cloudbees has been successfully connected.
         </strong>
       </div>
     </j:if>
@@ -26,7 +26,7 @@
           <i class="fa fa-exclamation-triangle"/>
           Invalid configuration.
         </strong>
-        <p>Please <strong>fix it</strong> to start using Jenkins Health Advisor by CloudBees.
+        <p>Please <strong>fix it</strong> to start using Jenkins Health Advisor by Cloudbees.
         </p>
       </div>
     </j:if>
@@ -34,7 +34,7 @@
       <div class="alert alert-danger" role="alert">
           <strong>
             <i class="fa fa-minus-circle"/>
-            Connection failure to Jenkins Health Advisor by CloudBees.
+            Connection failure to Jenkins Health Advisor by Cloudbees.
           </strong>
         <p>
           <pre>
@@ -52,7 +52,7 @@
         </p>
         <p>If it doesn't help, contact us:
           <a class="alert-link"
-            href="mailto:advisor-support@cloudbees.com?subject=Issue%20with%20Jenkins%20Health%20Advisor%20by%20CloudBees">
+            href="mailto:advisor-support@cloudbees.com?subject=Issue%20with%20Jenkins%20Health%20Advisor%20by%20Cloudbees">
             advisor-support@cloudbees.com
           </a>
         </p>
