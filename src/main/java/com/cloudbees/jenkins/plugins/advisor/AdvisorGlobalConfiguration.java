@@ -123,7 +123,7 @@ public class AdvisorGlobalConfiguration extends ManagementLink
             "com.cloudbees.opscenter.server.model.ConnectedMasterSupportComponent",
             "org.jenkinsci.plugins.useractivity.support.UserActivityComponent",
             "com.cloudbees.opscenter.support.FIPSSupport",
-            "com.cloudbees.jenkins.plugins.assurance.CloudbeesAssuranceSupport");
+            "com.cloudbees.jenkins.plugins.assurance.CloudBeesAssuranceSupport");
 
     private static final Set<String> ALLOWED_COMPONENTS;
 
