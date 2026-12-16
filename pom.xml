@@ -13,8 +13,8 @@
   <version>${changelist}</version>
   <packaging>hpi</packaging>
 
-  <name>Jenkins Health Advisor by CloudBees</name>
-  <description>Get daily reports on security, performance, and/or stability issues found in your Jenkins controller by connecting to CloudBees.</description>
+  <name>Jenkins Health Advisor by Cloudbees</name>
+  <description>Get daily reports on security, performance, and/or stability issues found in your Jenkins controller by connecting to Cloudbees.</description>
   <url>https://github.com/jenkinsci/${project.artifactId}-plugin</url>
 
   <licenses>

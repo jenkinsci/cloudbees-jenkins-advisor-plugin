@@ -275,7 +275,7 @@ public class AdvisorGlobalConfiguration extends ManagementLink
             }
         } catch (Exception e) {
             LOG.severe(
-                    "Unable to save Jenkins Health Advisor by CloudBees configuration: " + Functions.printThrowable(e));
+                    "Unable to save Jenkins Health Advisor by Cloudbees configuration: " + Functions.printThrowable(e));
             return FormValidation.error("Unable to save configuration: " + e.getMessage());
         }
     }

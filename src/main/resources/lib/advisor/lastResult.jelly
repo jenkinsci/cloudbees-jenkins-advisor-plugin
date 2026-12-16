@@ -1,7 +1,7 @@
 <?jelly escape-by-default='true'?>
 <j:jelly xmlns:j="jelly:core" xmlns:st="jelly:stapler">
   <st:documentation>
-    Check if Jenkins Health Advisor by CloudBees the server is available.
+    Check if Jenkins Health Advisor by Cloudbees the server is available.
     <st:attribute name="result" use="required">
       The result of the previous upload.
     </st:attribute>

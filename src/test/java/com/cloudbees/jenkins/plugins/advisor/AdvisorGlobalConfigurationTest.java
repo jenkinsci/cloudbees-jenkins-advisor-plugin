@@ -46,7 +46,7 @@ import org.kohsuke.stapler.StaplerRequest2;
 
 /**
  * Test the AdvisorGlobalConfiguration page; essentially the core of
- * the Jenkins Health Advisor by CloudBees connection.
+ * the Jenkins Health Advisor by Cloudbees connection.
  */
 @WithJenkins
 class AdvisorGlobalConfigurationTest {
